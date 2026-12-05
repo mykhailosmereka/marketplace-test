@@ -1,9 +1,9 @@
 {
   "name": "team-marketplace",
   "owner": {
-    "name": "Platform Team",
-    "email": "platform@your-org.example",
-    "url": "https://github.com/your-org/team-marketplace"
+    "name": "Mykhailo Smereka Team",
+    "email": "smerekam@gmail.com",
+    "url": "https://github.com/mykhailosmereka/marketplace-test"
   },
   "plugins": [
     {
